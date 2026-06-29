@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: arial, sans-serif;
+    background-color: black;
+    color: white;
+    line-height: 1.6;
+}
+
+.topo {
+    text-align: center;
+}
+
+.topo h1 {
+    font-size: 24px;
+    font-weight: 500;
+    color: white;
+    background-color: red;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.logo {
+    width: 300px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.menu{
+    padding: 16px 0;
+}
+
+.menu a{
+    color: #b30000;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.sobre {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.sobre h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    font-size: 18px;
+    max-width: 1000px;
+    margin: 0 auto 25px;
+}
+
+.aplicativo {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 40px;
+    margin-top: 60px;
+}
+
+.aplicativo h2 {
+    font-size: 40px;
+    background-color: white;
+    width: 600px;
+    color: red ;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.aplicativo p {
+    width: 400px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.consultoria-online {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+.consultoria-online h2 {
+   font-size: 40px;
+   color: white;
+}
+
+.consultoria-online span {
+    color: red;
+}
+
+.consultoria-online p {
+    width: 550px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.saiba-mais {
+    color: white;
+    font-weight: bold;
+}
+
+.produtos {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+.produto {
+    width: 280px;
+    border: 1px solid #666;
+    background-color: black;
+    text-align: center;
+}
+
+.produto h3 {
+    color: white;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.protocolos {
+    color: white;
+    margin: 20px 0 60px;
+}
+
+.produto-info {
+    background-color: red;
+    color: white;
+    padding: 20px;
+}
+
+.consultoria-presencial {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+.consultoria-presencial h2 {
+   font-size: 40px;
+   color: white;
+}
+
+.consultoria-presencial span {
+    color: rgb(209, 119, 29);
+}
+
+.consultoria-presencial p {
+    width: 550px;
+    font-size: 16px;
+    text-align: center;
+    margin: 60px 30px ;
+}
+
+.saiba-mais {
+    color: white;
+    font-weight: bold;
+}
+
+.localizacao {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.localizacao h3 {
+    font-size: 30px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.localizacao p {
+    font-size: 20px;
+    margin-bottom: 20px; 
+    color: red;
+    
+}
+
+.localizacao span {
+    color: red;
+}
+
+.localizacao a {
+    color: red;
+    text-decoration: none;
+}
+
+.localizacao iframe {
+    width: 400px;
+    height: 350px;
+    border-radius: 10px;
+}
+
+
+
+
+
+
